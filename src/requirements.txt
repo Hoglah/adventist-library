@@ -1,0 +1,7 @@
+fastapi[standard]
+sqlmodel
+asyncpg
+passlib[bcrypt]
+pyjwt
+python-multipart
+pydantic-settings
