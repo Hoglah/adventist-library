@@ -9,9 +9,10 @@ def register_middleware(app: FastAPI) -> None:
         CORSMiddleware,
         allow_origins=[
             "http://localhost:5173",
-            "https://adventist-library-wine.vercel.app",
+            "https://adventist-library-qvn4.vercel.app",
             Config.DOMAIN,
         ],
+        allow_origin_regex=r"https://adventist-library.*\.vercel\.app",
         allow_credentials=True,
         allow_methods=["*"],
         allow_headers=["*"],
